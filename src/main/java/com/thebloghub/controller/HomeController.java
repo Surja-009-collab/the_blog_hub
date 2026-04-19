@@ -16,13 +16,13 @@ public class HomeController {
 
     /**
      * Root URL handler:
-     * http://localhost:8084/the_bloghub/  →  auth/landing
+     * http://localhost:8084/the_bloghub/ → auth/landing
      *
      * This is what index.jsp should do too — but Spring MVC
      * intercepts requests before index.jsp runs, so we need this.
      */
-    @GetMapping("/landing")
+    @GetMapping("/")
     public String landing() {
-        return "auth/landing";   // /WEB-INF/views/auth/landing.jsp
+        return "auth/landing"; // /WEB-INF/views/auth/landing.jsp
     }
 }
